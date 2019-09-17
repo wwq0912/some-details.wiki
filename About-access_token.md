@@ -1,4 +1,4 @@
-# How to get access_token:
+### How to get access_token:
 
 `https://api.weixin.qq.com/cgi-bin/token?grant_type=client_credential&appid=${conf.appid}&secret=${conf.secret}`
 
